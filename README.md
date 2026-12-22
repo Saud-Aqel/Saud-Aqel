@@ -86,30 +86,30 @@
 <table align="center" width="850">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/AhmedYaser-Mt/Project-13-Bank-System-and-Currency-Exchange_OOP_">🏦 Bank System & Currency Exchange</a></h3>
-      <p>An OOP-based Bank System in C++ extended with a Currency Exchange module. Allows viewing current exchange rates, converting currencies, & managing balances.</p>
+      <h3><a href="https://github.com/Saud-Aqel/Simple-Bank-System">🏦 Simple Bank System</a></h3>
+      <p>A C++ console Bank Management System featuring full client CRUD operations, financial transactions, user management, and role-based bitwise permissions with file storage.</p>
       <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" />
-      <img src="https://img.shields.io/badge/OOP-312942?style=flat&logoColor=C2B2EB" />
+      <img src="https://img.shields.io/badge/File%20Handling-312942?style=flat&logoColor=C2B2EB" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/AhmedYaser-Mt/Project-18-Dynamic-Array-Class">📦 Dynamic Array Class</a></h3>
-      <p>Engineered a fully reusable Dynamic Array template in C++ to demonstrate strong understanding of manual memory allocation and data structure implementation.</p>
+      <h3><a href="https://github.com/Saud-Aqel/ATM-System">🏧 ATM System</a></h3>
+      <p>A C++ console ATM simulation supporting Account/PIN login, quick and normal withdrawals (multiples of 5), deposits, balance inquiries, and persistent text-file records.</p>
       <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" />
-      <img src="https://img.shields.io/badge/DSA-312942?style=flat&logoColor=C2B2EB" />
+      <img src="https://img.shields.io/badge/CLI-312942?style=flat&logoColor=C2B2EB" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/AhmedYaser-Mt/Project-15-Double-Linked-List-Class">🔗 Doubly Linked List Class</a></h3>
-      <p>A reusable C++ Doubly Linked List implemented using templates and OOP principles. Supports core operations like insertion, deletion, and traversal.</p>
+      <h3><a href="https://github.com/Saud-Aqel/Math-Game">🧮 Math Game</a></h3>
+      <p>An interactive C++ console Math Quiz game with configurable question counts, difficulty levels (Easy to Mix), arithmetic operations, instant feedback, and PASS/FAIL summaries.</p>
       <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" />
-      <img src="https://img.shields.io/badge/DSA-312942?style=flat&logoColor=C2B2EB" />
+      <img src="https://img.shields.io/badge/Console%20Game-312942?style=flat&logoColor=C2B2EB" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/AhmedYaser-Mt/Project-8-String-Library-OOP-">🔤 String Library OOP</a></h3>
-      <p>A reusable C++ string utility library built using Object-Oriented Programming, implementing various algorithms for text processing and string manipulation.</p>
+      <h3><a href="https://github.com/Saud-Aqel/Stone-Paper-Scissor-Game">🎮 Stone-Paper-Scissor Game</a></h3>
+      <p>An interactive C++ console game against the computer with configurable rounds, live color-coded round outcomes, win/draw tracking, and a complete Game Over summary.</p>
       <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" />
-      <img src="https://img.shields.io/badge/OOP-312942?style=flat&logoColor=C2B2EB" />
+      <img src="https://img.shields.io/badge/Console%20Game-312942?style=flat&logoColor=C2B2EB" />
     </td>
   </tr>
 </table>
