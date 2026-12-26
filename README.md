@@ -9,13 +9,13 @@
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
 🎓 Student at **Sana'a University - Faculty of Computers & Information Technology**
 
-💻 Interested in **Programming & Software Development** 
+💻 Interested in **Programming & Software Development**
 
-📚 Focused on :
+📚 Focused on:
 
  🔹 C++  
  🔹 Object-Oriented Programming  
@@ -29,8 +29,7 @@
  🔹 Windows Forms  
  🔹 SQL Server  
 
-
-🌐 Documenting my coding journey and building projects on **LinkedIn**
+🌐 Documenting my coding journey and building projects on [**LinkedIn**](https://www.linkedin.com/in/saud-aqel)
 
 📍 Following **ProgrammingAdvices Roadmap** 👨‍🏫 Instructor **Dr. Mohammed Abu-Hadhoud**
 
@@ -42,24 +41,23 @@
 
 <table align="center">
   <tr align="center">
- <td width="28%">
-  <h3>🧠 Core & Langs</h3>
-  <img src="https://skillicons.dev/icons?i=cpp" align="middle" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/OOP-green?style=for-the-badge" align="middle" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/DSA-yellow?style=for-the-badge" align="middle" />
-</td>
-<td width="33%">
-  <h3> 🚀 Backend & Frameworks</h3>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,windows" />
-</td>
-<td width="33%" align="center">
-  <h3> 🛠 Database & Tools</h3>
-  <img src="https://skillicons.dev/icons?i=visualstudio" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="42" height="42" />
-</td>
+    <td width="34%" align="center">
+      <h3>🧠 Core & Langs</h3>
+      <img src="https://skillicons.dev/icons?i=cpp" align="middle" />
+      <br><br>
+      <img src="https://img.shields.io/badge/OOP-312942?style=for-the-badge&logoColor=C2B2EB" align="middle" />
+      <img src="https://img.shields.io/badge/DSA-312942?style=for-the-badge&logoColor=C2B2EB" align="middle" />
+    </td>
+    <td width="33%" align="center">
+      <h3>🚀 Backend & Frameworks</h3>
+      <img src="https://skillicons.dev/icons?i=cs,dotnet,windows" />
+    </td>
+    <td width="33%" align="center">
+      <h3>🛠 Database & Tools</h3>
+      <img src="https://skillicons.dev/icons?i=visualstudio" align="middle" />
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" align="middle" />
+    </td>
   </tr>
 </table>
 
@@ -69,11 +67,13 @@
 
 <div align="center">
 
-# 🔥 GitHub Streak
+## 🔥 GitHub Streak
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saud-Aqel&background=0D0B12&border=312942&fire=C2B2EB&ring=C2B2EB&currStreakLabel=C2B2EB&sideLabels=C2B2EB&dates=A994DE&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" />
 </p>
+
+</div></p>
 
 ---
 
@@ -134,7 +134,7 @@
 <img src="https://img.shields.io/badge/WhatsApp-312942?style=for-the-badge&logo=whatsapp&logoColor=C2B2EB"/>
 </a>
 
-<a href="https://t.me/Saud_CS">
+<a href="https://t.me/SaudAqel">
 <img src="https://img.shields.io/badge/Telegram-312942?style=for-the-badge&logo=telegram&logoColor=C2B2EB"/>
 </a>
 
