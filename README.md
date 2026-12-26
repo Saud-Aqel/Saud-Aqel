@@ -85,6 +85,15 @@
 
 <table align="center" width="850">
   <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/Saud-Aqel/Advanced-Bank-System-OOP">🏛️ Advanced Bank System & Currency Exchange (OOP)</a></h3>
+      <p>An Object-Oriented C++ Bank Management & Currency Exchange System featuring inheritance, file persistence, encrypted user logins with 3-trial lockout, account transfers, audit logs, and role-based bitwise permissions.</p>
+      <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" />
+      <img src="https://img.shields.io/badge/OOP-312942?style=flat&logoColor=C2B2EB" />
+      <img src="https://img.shields.io/badge/File%20Handling-312942?style=flat&logoColor=C2B2EB" />
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Saud-Aqel/Simple-Bank-System">🏦 Simple Bank System</a></h3>
       <p>A C++ console Bank Management System featuring full client CRUD operations, financial transactions, user management, and role-based bitwise permissions with file storage.</p>
