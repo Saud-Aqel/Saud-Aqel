@@ -85,12 +85,19 @@
 
 <table align="center" width="850">
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Saud-Aqel/Advanced-Bank-System-OOP">🏛️ Advanced Bank System & Currency Exchange (OOP)</a></h3>
       <p>An Object-Oriented C++ Bank Management & Currency Exchange System featuring inheritance, file persistence, encrypted user logins with 3-trial lockout, account transfers, audit logs, and role-based bitwise permissions.</p>
       <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" />
       <img src="https://img.shields.io/badge/OOP-312942?style=flat&logoColor=C2B2EB" />
       <img src="https://img.shields.io/badge/File%20Handling-312942?style=flat&logoColor=C2B2EB" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Saud-Aqel/Data-Structures-OOP-CPP">🧩 Data Structures (OOP & Templates)</a></h3>
+      <p>A reusable C++20 library implementing Doubly Linked List, Dynamic Array, Queue, and Stack templates from scratch, plus Undo/Redo String and Queue Line ticketing systems.</p>
+      <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" />
+      <img src="https://img.shields.io/badge/OOP-312942?style=flat&logoColor=C2B2EB" />
+      <img src="https://img.shields.io/badge/DSA-312942?style=flat&logoColor=C2B2EB" />
     </td>
   </tr>
   <tr>
