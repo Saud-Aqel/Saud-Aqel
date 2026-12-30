@@ -31,7 +31,7 @@
 
 🌐 Documenting my coding journey and building projects on [**LinkedIn**](https://www.linkedin.com/in/saud-aqel)
 
-📍 Following **ProgrammingAdvices Roadmap** 👨‍🏫 Instructor **Dr. Mohammed Abu-Hadhoud**
+📍 Following **ProgrammingAdvices Roadmap** 👨‍🏫 Instructor **Dr. Mohammed Abu-Hadhoud** — [Course 7 & 8 Solutions](https://github.com/Saud-Aqel/Algorithms-Problem-Solving-CPP)
 
 ---
 
@@ -73,7 +73,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saud-Aqel&background=0D0B12&border=312942&fire=C2B2EB&ring=C2B2EB&currStreakLabel=C2B2EB&sideLabels=C2B2EB&dates=A994DE&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" />
 </p>
 
-</div></p>
+</div>
 
 ---
 
